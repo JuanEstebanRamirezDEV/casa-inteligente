@@ -1,0 +1,5 @@
+gTTS==2.5.4
+pygame==2.6.0
+SpeechRecognition==3.11.0
+PyAudio==0.2.14
+openai==1.55.0
